@@ -1,101 +1,110 @@
 [
- {
-  "id": "A-f01",
-  "at": "2026-11-27T18:00",
-  "type": "post",
-  "files": [
-   "batch-1/f01-whole-world.jpg"
-  ],
-  "caption": "An idle game, but it's a whole world. 🌲\nVigil Born is an idle MMORPG: chop, mine, fish and fight in one shared world full of real players. Log off and your hero keeps going.\nFree in your browser. Early Access December 1. Link in bio.\n\n#VigilBorn #idlegame #MMORPG #pixelart #indiegame"
- },
- {
-  "id": "D-countdown3",
-  "at": "2026-11-28T12:00",
-  "type": "post",
-  "files": [
-   "batch-1/countdown-3-days.jpg"
-  ],
-  "caption": "3 days. ⏳\nVigil Born opens in Early Access on Tuesday, December 1 at 10 AM Eastern. Free in your browser. Claim your name: link in bio.\n\n#VigilBorn #idlegame #MMORPG #earlyaccess #indiegame"
- },
- {
-  "id": "D-story3",
-  "at": "2026-11-28T12:00",
-  "type": "story",
-  "files": [
-   "batch-1/countdown-3-days.jpg"
-  ],
-  "caption": ""
- },
- {
-  "id": "E-reel02",
-  "at": "2026-11-27T20:00",
-  "type": "reel",
-  "files": [
-   "batch-1/reel-02-not-a-menu-15s.mp4"
-  ],
-  "caption": "An idle MMO that's a world, not a menu.\nNo spreadsheet of progress bars. A real map, real players, real bosses. Dec 1.\n\n#VigilBorn #idlegame #MMORPG #pixelart #indiedev"
- },
- {
-  "id": "H-countdown1",
-  "at": "2026-11-30T12:00",
-  "type": "post",
-  "files": [
-   "batch-1/countdown-1-days.jpg"
-  ],
-  "caption": "Tomorrow. ⚔️\nVigil Born Early Access opens December 1 at 10 AM Eastern. Free, in your browser, no download. Link in bio.\n\n#VigilBorn #idlegame #MMORPG #earlyaccess #freetoplay"
- },
- {
-  "id": "H-story1",
-  "at": "2026-11-30T12:00",
-  "type": "story",
-  "files": [
-   "batch-1/countdown-1-days.jpg"
-  ],
-  "caption": ""
- },
- {
-  "id": "I-reel03",
-  "at": "2026-11-30T18:00",
-  "type": "reel",
-  "files": [
-   "batch-1/reel-03-early-access-60s.mp4"
-  ],
-  "caption": "The full Early Access trailer. 60 seconds of the world you'll be playing in tomorrow.\n\n#VigilBorn #idlegame #MMORPG #indiedev #earlyaccess"
- },
- {
-  "id": "J-story-today",
-  "at": "2026-12-01T08:00",
-  "type": "story",
-  "files": [
-   "batch-1/countdown-today.jpg"
-  ],
-  "caption": ""
- },
- {
-  "id": "J-live",
-  "at": "2026-12-01T10:00",
-  "type": "post",
-  "files": [
-   "batch-1/now-live.jpg"
-  ],
-  "caption": "Vigil Born is live. 🔥\nThe idle MMORPG where your hero keeps playing after you log off. Free in your browser right now. Link in bio. See you in Thistlewick.\n\n#VigilBorn #idlegame #MMORPG #freetoplay #browsergame"
- },
- {
-  "id": "J-story-live",
-  "at": "2026-12-01T10:00",
-  "type": "story",
-  "files": [
-   "batch-1/now-live.jpg"
-  ],
-  "caption": ""
- },
- {
-  "id": "K-reel04",
-  "at": "2026-12-01T14:00",
-  "type": "reel",
-  "files": [
-   "batch-1/reel-04-out-now-60s.mp4"
-  ],
-  "caption": "Out now. Free. Go claim your name before someone else does. Link in bio.\n\n#VigilBorn #idlegame #MMORPG #freetoplay #indiegame"
- }
+  {
+    "id": "A-f01",
+    "at": "2026-11-27T18:00",
+    "type": "post",
+    "files": [
+      "batch-1/f01-whole-world.jpg"
+    ],
+    "caption": "An idle game, but it's a whole world. 🌲\nVigil Born is an idle MMORPG: chop, mine, fish and fight in one shared world full of real players. Log off and your hero keeps going.\nFree in your browser. Early Access December 1. Link in bio.\n\n#VigilBorn #idlegame #MMORPG #pixelart #indiegame"
+  },
+  {
+    "id": "E-reel02",
+    "at": "2026-11-27T20:00",
+    "type": "reel",
+    "files": [
+      "batch-1/reel-02-not-a-menu-15s.mp4"
+    ],
+    "caption": "An idle MMO that's a world, not a menu.\nNo spreadsheet of progress bars. A real map, real players, real bosses. Dec 1.\n\n#VigilBorn #idlegame #MMORPG #pixelart #indiedev"
+  },
+  {
+    "id": "D-countdown3",
+    "at": "2026-11-28T12:00",
+    "type": "post",
+    "files": [
+      "batch-1/countdown-3-days.jpg"
+    ],
+    "caption": "3 days. ⏳\nVigil Born opens in Early Access on Tuesday, December 1 at 10 AM Eastern. Free in your browser. Claim your name: link in bio.\n\n#VigilBorn #idlegame #MMORPG #earlyaccess #indiegame"
+  },
+  {
+    "id": "D-story3",
+    "at": "2026-11-28T12:00",
+    "type": "story",
+    "files": [
+      "batch-1/countdown-3-days.jpg"
+    ],
+    "caption": ""
+  },
+  {
+    "id": "R1-logoff",
+    "at": "2026-11-28T18:00",
+    "type": "reel",
+    "files": [
+      "reels-3/r-logoff-dec1.mp4"
+    ],
+    "caption": "You log off. Your hero doesn't. 🌙\nVigil Born is an idle MMORPG: your hero keeps chopping, mining and fighting in a shared world while you sleep. Come back to everything you earned.\nFree in your browser. Early Access December 1. Link in bio.\n\n#VigilBorn #idlegame #MMORPG #pixelart #idlemmo"
+  },
+  {
+    "id": "H-countdown1",
+    "at": "2026-11-30T12:00",
+    "type": "post",
+    "files": [
+      "batch-1/countdown-1-days.jpg"
+    ],
+    "caption": "Tomorrow. ⚔️\nVigil Born Early Access opens December 1 at 10 AM Eastern. Free, in your browser, no download. Link in bio.\n\n#VigilBorn #idlegame #MMORPG #earlyaccess #freetoplay"
+  },
+  {
+    "id": "H-story1",
+    "at": "2026-11-30T12:00",
+    "type": "story",
+    "files": [
+      "batch-1/countdown-1-days.jpg"
+    ],
+    "caption": ""
+  },
+  {
+    "id": "I-reel03",
+    "at": "2026-11-30T18:00",
+    "type": "reel",
+    "files": [
+      "batch-1/reel-03-early-access-60s.mp4"
+    ],
+    "caption": "The full Early Access trailer. 60 seconds of the world you'll be playing in tomorrow.\n\n#VigilBorn #idlegame #MMORPG #indiedev #earlyaccess"
+  },
+  {
+    "id": "J-story-today",
+    "at": "2026-12-01T08:00",
+    "type": "story",
+    "files": [
+      "batch-1/countdown-today.jpg"
+    ],
+    "caption": ""
+  },
+  {
+    "id": "J-live",
+    "at": "2026-12-01T10:00",
+    "type": "post",
+    "files": [
+      "batch-1/now-live.jpg"
+    ],
+    "caption": "Vigil Born is live. 🔥\nThe idle MMORPG where your hero keeps playing after you log off. Free in your browser right now. Link in bio. See you in Thistlewick.\n\n#VigilBorn #idlegame #MMORPG #freetoplay #browsergame"
+  },
+  {
+    "id": "J-story-live",
+    "at": "2026-12-01T10:00",
+    "type": "story",
+    "files": [
+      "batch-1/now-live.jpg"
+    ],
+    "caption": ""
+  },
+  {
+    "id": "K-reel04",
+    "at": "2026-12-01T14:00",
+    "type": "reel",
+    "files": [
+      "batch-1/reel-04-out-now-60s.mp4"
+    ],
+    "caption": "Out now. Free. Go claim your name before someone else does. Link in bio.\n\n#VigilBorn #idlegame #MMORPG #freetoplay #indiegame"
+  }
 ]
