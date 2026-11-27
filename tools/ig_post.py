@@ -12,7 +12,7 @@ from zoneinfo import ZoneInfo
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 IG_USER = '17841480839610989'
-BASE_URL = os.environ.get('MEDIA_BASE', 'https://raw.githubusercontent.com/boyolad/vigilborn-media/main/')
+BASE_URL = os.environ.get('MEDIA_BASE', 'https://boyolad.github.io/vigilborn-media/')
 TOKEN = os.environ.get('IG_ACCESS_TOKEN', '').strip()
 API = 'https://graph.instagram.com/v23.0' if TOKEN.startswith('IG') else 'https://graph.facebook.com/v23.0'
 ET = ZoneInfo('America/New_York')
