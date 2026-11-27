@@ -79,6 +79,18 @@ def main():
     else:
         todo = [i for i in sched if i['id'] not in posted
                 and datetime.datetime.fromisoformat(i['at']).replace(tzinfo=ET) <= now]
+    if cmd != 'one' and todo:
+        # Dedupe against what is already on Instagram (fresh sessions may not have posted.json).
+        live = call('GET', f'{IG_USER}/media', fields='caption,timestamp', limit='50').get('data', [])
+        heads = {(m.get('caption') or '').split('\n')[0].strip() for m in live}
+        stories = call('GET', f'{IG_USER}/stories', fields='timestamp').get('data', [])
+        st_times = [datetime.datetime.fromisoformat(x['timestamp'].replace('+0000', '+00:00')) for x in stories]
+        def done(i):
+            if i['type'] == 'story':
+                at = datetime.datetime.fromisoformat(i['at']).replace(tzinfo=ET)
+                return any(t >= at for t in st_times)
+            return i['caption'].split('\n')[0].strip() in heads
+        todo = [i for i in todo if not done(i)]
     for item in todo:
         if '--dry' in sys.argv: print('WOULD POST', item['id'], item['type'], item['files']); continue
         mid, link = publish(item)
