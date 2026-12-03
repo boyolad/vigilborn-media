@@ -51,6 +51,8 @@ def container(item):
     if kind == 'reel':
         return call('POST', f'{IG_USER}/media', media_type='REELS', video_url=url(files[0]), caption=cap, share_to_feed='true')['id']
     if kind == 'story':
+        if files[0].endswith('.mp4'):   # a video Story (vertical clip, up to 60 s)
+            return call('POST', f'{IG_USER}/media', media_type='STORIES', video_url=url(files[0]))['id']
         return call('POST', f'{IG_USER}/media', media_type='STORIES', image_url=url(files[0]))['id']
     raise SystemExit(f'unknown type {kind}')
 
